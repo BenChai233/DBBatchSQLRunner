@@ -1,0 +1,14 @@
+# Build output
+target/
+dependency-reduced-pom.xml
+
+# IDE and local files
+.idea/
+*.iml
+
+# Runtime logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
